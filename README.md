@@ -1,5 +1,7 @@
 # SCHOTT ColdVision CV-LS
 
+[![TeamCity](https://img.shields.io/github/checks-status/COO-Utilities/schott/main?label=TeamCity)](http://plum.caltech.edu:8112/buildConfiguration/CooUtilities_schott) [![version](https://img.shields.io/github/v/tag/COO-Utilities/schott?sort=semver&label=version)](https://github.com/COO-Utilities/schott/tags) ![python](https://img.shields.io/badge/python-%E2%89%A53.10-blue) <!-- teamcity-status -->
+
 Python driver for the SCHOTT ColdVision CV-LS fiber-optic light
 source.
 
